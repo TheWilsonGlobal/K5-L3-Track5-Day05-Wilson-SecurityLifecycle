@@ -1,21 +1,21 @@
 bang,cot,lop,dlcn,can_cu,owner
-hanh_khach,ho_ten,,,,
-hanh_khach,so_dien_thoai,,,,
-hanh_khach,email,,,,
-hanh_khach,ngay_sinh,,,,
-hanh_khach,dong_y_tiep_thi,,,,
-chuyen_di,diem_don_vi_do_kinh_do,,,,
-chuyen_di,lich_su_chuyen,,,,
-chuyen_di,gia_cuoc_vnd,,,,
-thanh_toan,so_the_token,,,,
-thanh_toan,so_the_4_so_cuoi,,,,
-tai_xe,so_cccd,,,,
-tai_xe,anh_cccd,,,,
-tai_xe,anh_khuon_mat,,,,
-tai_xe,bien_so_xe,,,,
-tai_xe,so_tai_khoan_ngan_hang,,,,
-tai_xe,khai_bao_suc_khoe,,,,
-tai_xe,diem_danh_gia,,,,
-ho_tro,noi_dung_chat,,,,
-bao_cao,doanh_thu_theo_kenh_tuan,,,,
-cong_ty,bang_gia_cong_bo,,,,
+hanh_khach,ho_ten,NOI_BO,co_ban,NĐ 356/2025/NĐ-CP Điều 3 (danh mục dữ liệu cơ bản; số khoản cho họ tên chưa đối chiếu),Trưởng khối Vận hành
+hanh_khach,so_dien_thoai,MAT,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 7 (số điện thoại),Trưởng khối Vận hành
+hanh_khach,email,MAT,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 11 (thông tin khác xác định được cá nhân; suy luận của nhóm; câu hỏi gửi Pháp chế),Trưởng khối Vận hành
+hanh_khach,ngay_sinh,NOI_BO,co_ban,NĐ 356/2025/NĐ-CP Điều 3 (danh mục dữ liệu cơ bản; số khoản chưa đối chiếu),Trưởng khối Vận hành
+hanh_khach,dong_y_tiep_thi,NOI_BO,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 11 (gắn với một khách cụ thể; suy luận của nhóm),Trưởng khối Vận hành
+chuyen_di,diem_don_vi_do_kinh_do,HAN_CHE,nhay_cam,NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm h (vị trí của cá nhân xác định qua dịch vụ định vị),Trưởng khối Vận hành
+chuyen_di,lich_su_chuyen,MAT,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 11 (gắn với một khách; chứa điểm đón và đến; câu hỏi gửi Pháp chế),Trưởng khối Vận hành
+chuyen_di,gia_cuoc_vnd,NOI_BO,khong,,Trưởng khối Vận hành
+thanh_toan,so_the_token,HAN_CHE,nhay_cam,NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm k (thông tin thẻ ngân hàng),Trưởng khối Tài chính
+thanh_toan,so_the_4_so_cuoi,HAN_CHE,nhay_cam,NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm k (một phần thông tin thẻ; xếp nhạy cảm theo nguyên tắc thận trọng; chờ Pháp chế),Trưởng khối Tài chính
+tai_xe,so_cccd,HAN_CHE,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 7 (số định danh cá nhân),Trưởng khối Vận hành
+tai_xe,anh_cccd,HAN_CHE,nhay_cam,NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm i (hình ảnh thẻ căn cước),Trưởng khối Vận hành
+tai_xe,anh_khuon_mat,HAN_CHE,nhay_cam,NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm đ (dữ liệu sinh trắc học),Trưởng khối Vận hành
+tai_xe,bien_so_xe,NOI_BO,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 7 (số biển số xe),Trưởng khối Vận hành
+tai_xe,so_tai_khoan_ngan_hang,HAN_CHE,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 10 (thông tin tài khoản số; số tài khoản ngân hàng chưa xác định được vị trí điều khoản; chờ Pháp chế),Trưởng khối Tài chính
+tai_xe,khai_bao_suc_khoe,HAN_CHE,nhay_cam,NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm d (tình trạng sức khỏe),Trưởng khối Vận hành
+tai_xe,diem_danh_gia,NOI_BO,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 11 (gắn với một tài xế; suy luận của nhóm),Trưởng khối Vận hành
+ho_tro,noi_dung_chat,MAT,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 11 (chat chứa dữ liệu cá nhân dạng tự do; phải che trước khi dùng ngoài tổng đài),Trưởng khối Vận hành
+bao_cao,doanh_thu_theo_kenh_tuan,NOI_BO,khong,,Trưởng khối Tài chính
+cong_ty,bang_gia_cong_bo,CONG_KHAI,khong,,Trưởng khối Vận hành

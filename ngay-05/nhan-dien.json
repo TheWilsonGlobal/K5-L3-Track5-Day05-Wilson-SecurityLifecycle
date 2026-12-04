@@ -1,5 +1,5 @@
 {
-  "_ghi_chu": "Bộ nhận diện khởi đầu: chỉ có EMAIL và SDT dạng đơn giản. Nhóm sửa SDT và thêm CCCD, BIEN_SO, STK, THE, HO_TEN, DIA_CHI. Mỗi bộ: loai, mau (danh sách regex Python), diem (0–1), ngu_canh (từ đứng trước làm tăng điểm), loai_tru (từ đứng trước làm giảm điểm), kiem_tra (luhn | ma_tinh_cccd | bỏ trống). Ghi nguồn của mỗi bộ vào ngay-05/lab-5.md.",
+  "_ghi_chu": "Bộ nhận diện của nhóm. Mỗi bộ: loai, mau (danh sách regex Python), diem (0–1), ngu_canh (từ đứng trước làm tăng điểm), loai_tru (từ đứng trước làm giảm điểm), kiem_tra (luhn | ma_tinh_cccd | bỏ trống). Nguồn của từng bộ ghi trong ngay-05/lab-5.md. Chỉnh theo tập dev (du-lieu/chat_dev.csv), không theo tập kiểm.",
   "nguong": 0.5,
   "nhan_dien": [
     {
@@ -11,9 +11,53 @@
     },
     {
       "loai": "SDT",
-      "mau": ["\\b0\\d{9}\\b"],
+      "mau": ["(?<!\\d)(?:\\+84|0)(?:[ .]?\\d){9}(?!\\d)"],
       "diem": 0.6,
       "ngu_canh": ["số điện thoại", "sđt", "gọi", "liên hệ"],
+      "loai_tru": []
+    },
+    {
+      "loai": "CCCD",
+      "mau": ["(?<!\\d)\\d{12}(?!\\d)"],
+      "diem": 0.5,
+      "ngu_canh": ["căn cước", "cccd", "cmnd", "chứng minh"],
+      "loai_tru": ["khiếu nại"],
+      "kiem_tra": "ma_tinh_cccd"
+    },
+    {
+      "loai": "BIEN_SO",
+      "mau": ["\\b\\d{2}[A-Z]{1,2}\\d?-\\d{3}\\.\\d{2}\\b"],
+      "diem": 0.8,
+      "ngu_canh": ["biển số", "biển", "xe"],
+      "loai_tru": []
+    },
+    {
+      "loai": "STK",
+      "mau": ["(?<!\\d)\\d{8,14}(?!\\d)"],
+      "diem": 0.2,
+      "ngu_canh": ["stk", "tài khoản", "ngân hàng", "vietcombank", "acb", "chuyển tiền"],
+      "loai_tru": ["khiếu nại"]
+    },
+    {
+      "loai": "THE",
+      "mau": ["(?<!\\d)\\d{4}(?: ?\\d{4}){3}(?!\\d)"],
+      "diem": 0.4,
+      "ngu_canh": ["thẻ", "bị trừ"],
+      "loai_tru": ["mã giao dịch"],
+      "kiem_tra": "luhn"
+    },
+    {
+      "loai": "HO_TEN",
+      "mau": [
+        "(?<=\\b[Aa]nh )[A-ZÀ-ỸĐ][a-zà-ỹđ]+(?: [A-ZÀ-ỸĐ][a-zà-ỹđ]+)+",
+        "(?<=\\b[Cc]hị )[A-ZÀ-ỸĐ][a-zà-ỹđ]+(?: [A-ZÀ-ỸĐ][a-zà-ỹđ]+)+",
+        "(?<=\\b[Kk]hách )[A-ZÀ-ỸĐ][a-zà-ỹđ]+(?: [A-ZÀ-ỸĐ][a-zà-ỹđ]+)+",
+        "(?<=\\b[Tt]ài xế )[A-ZÀ-ỸĐ][a-zà-ỹđ]+(?: [A-ZÀ-ỸĐ][a-zà-ỹđ]+)+",
+        "(?<=tên trên thẻ )[A-ZÀ-ỸĐ][a-zà-ỹđ]+(?: [A-ZÀ-ỸĐ][a-zà-ỹđ]+)+",
+        "(?<=chủ tài khoản )[A-ZÀ-ỸĐ][a-zà-ỹđ]+(?: [A-ZÀ-ỸĐ][a-zà-ỹđ]+)+"
+      ],
+      "diem": 0.6,
+      "ngu_canh": [],
       "loai_tru": []
     }
   ]

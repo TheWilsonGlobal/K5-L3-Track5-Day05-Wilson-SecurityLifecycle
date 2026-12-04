@@ -1,11 +1,11 @@
 tap_du_lieu,thoi_han_thang,tinh_tu,can_cu,khi_het_han,owner,ghi_chu
-anh_cccd_tai_xe,,cuoi_nam_tao,,,,
-anh_khuon_mat_tai_xe,,cuoi_nam_tao,,,,
-chat_ho_tro,,cuoi_nam_tao,,,,
-chung_tu_thanh_toan,,cuoi_nam_tao,,,,
-chuyen_di,,cuoi_nam_tao,,,,
-diem_gps_tho,,cuoi_nam_tao,,,,
-du_lieu_gsht,,cuoi_nam_tao,,,,
-ghi_am_tong_dai,,cuoi_nam_tao,,,,
-hinh_anh_lai_xe,,cuoi_nam_tao,,,,
-log_dang_nhap,,cuoi_nam_tao,,,,
+anh_cccd_tai_xe,12,cuoi_nam_tao,NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm i (nhạy cảm); thời hạn 12 tháng theo mục đích đối chiếu hồ sơ; chờ Pháp chế xác nhận,XOA,Trưởng khối Vận hành,Kho có cả tài xế đã nghỉ; lệnh giữ thuế 2020 đã hết hiệu lực 30/6/2025
+anh_khuon_mat_tai_xe,12,cuoi_nam_tao,NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm đ (sinh trắc học); thời hạn 12 tháng theo mục đích đối chiếu đăng nhập; chờ Pháp chế xác nhận,XOA,Trưởng khối Vận hành,Sinh trắc học không ẩn danh được nên phải xóa
+chat_ho_tro,24,cuoi_nam_tao,Mục đích giải quyết khiếu nại và tra cứu; chưa có sàn luật đã xác minh; chờ Pháp chế xác nhận,AN_DANH,Trưởng khối Vận hành,Vụ kiện 8/2022 đang giữ pháp lý
+chung_tu_thanh_toan,120,cuoi_nam_tao,Nghị định 174/2016/NĐ-CP Điều 13 khoản 1 (chứng từ dùng trực tiếp ghi sổ; tối thiểu 10 năm),XOA,Kế toán trưởng,Sàn 10 năm đã đối chiếu nguyên văn khoản 1 Điều 13
+chuyen_di,36,cuoi_nam_tao,Nghị định 158/2024/NĐ-CP Điều 18 khoản 2 điểm c (lưu dữ liệu hợp đồng điện tử tối thiểu 03 năm),AN_DANH,Trưởng khối Vận hành,Hóa đơn thu tiền nằm ở chung_tu_thanh_toan (10 năm)
+diem_gps_tho,12,cuoi_nam_tao,Mục đích tính cước và giải quyết tranh chấp chuyến; không theo sàn GSHT vì đến từ app; chờ Pháp chế xác nhận,XOA,Trưởng khối Vận hành,Không phải thiết bị GSHT
+du_lieu_gsht,24,cuoi_nam_tao,Thông tư 71/2024/TT-BCA Điều 11 (sàn chưa đối chiếu được nguyên văn; báo chí đưa tối thiểu 1 năm); chờ Pháp chế xác nhận,XOA,Trưởng khối Vận hành,Vụ kiện 8/2022 đang giữ pháp lý
+hinh_anh_lai_xe,6,cuoi_nam_tao,Thông tư 71/2024/TT-BCA Điều 11 (sàn chưa đối chiếu được nguyên văn; báo chí đưa tối thiểu 3 tháng); nhạy cảm theo NĐ 356/2025/NĐ-CP Điều 4 khoản 1; chờ Pháp chế xác nhận,XOA,Trưởng khối Vận hành,Chọn mức sát sàn đã nêu, không dài hơn
+ghi_am_tong_dai,12,cuoi_nam_tao,Mục đích kiểm tra chất lượng và giải quyết khiếu nại; chưa có sàn luật đã xác minh; chờ Pháp chế xác nhận,XOA,Trưởng khối Vận hành,Giữ pháp lý 2022 còn hiệu lực
+log_dang_nhap,12,cuoi_nam_tao,Nghị định 53/2022/NĐ-CP Điều 27 khoản 3 (nhật ký hệ thống tối thiểu 12 tháng; nguồn thứ cấp; chưa đối chiếu nguyên văn),XOA,Trưởng khối Vận hành,Đội IT giữ bản sao kỹ thuật
